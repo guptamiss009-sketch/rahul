@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Car Showcase</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background: #111;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    background: url('https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg') no-repeat center/cover;
+    height: 300px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Cars Section */
+.cars {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 30%;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .card {
+        width: 90%;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Dream Cars</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Cars</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Luxury & Speed</h2>
+    <p>Explore the best cars in the world</p>
+</section>
+
+<section class="cars">
+
+    <div class="card">
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/053/733/179/small/every-detail-of-a-sleek-modern-car-captured-in-close-up-photo.jpg" alt="Sports Car">
+        <h3>Sports Car</h3>
+        <p>Fast and stylish performance car.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://media.zigcdn.com/media/model/2025/Jun/model-extimg-1146308685_930x620.jpg" alt="SUV">
+        <h3>SUV</h3>
+        <p>Comfortable and powerful SUV.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1149831/pexels-photo-1149831.jpeg" alt="Electric Car">
+        <h3>Electric Car</h3>
+        <p>Eco-friendly modern vehicle.</p>
+    </div>
+         <div class="card">
+        <img src="https://images.financialexpressdigital.com/2022/10/Rolls-Royce-Spectre-9.jpg" alt="Electric Car">
+        <h3>luxury car</h3>
+        <p>Eco-friendly modern vehicle.</p>
+    </div>
+     <div class="card">
+        <img src="https://stimg.cardekho.com/images/carexteriorimages/630x420/Mercedes-Benz/GLS/9791/1763535546980/front-left-side-47.jpg?impolicy=resize&imwidth=480" alt="Electric Car">
+        <h3>powerfull car</h3>
+        <p>Eco-friendly modern vehicle.</p>
+    </div>
+     <div class="card">
+        <img src="https://imgk.timesnownews.com/story/Audi_A4_new_front_0.png?tr=w-1200,h-900" alt="Electric Car">
+        <h3>branded car</h3>
+        <p>Eco-friendly modern vehicle.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Car Website</p>
+</footer>
+
+</body>
+</html>go
